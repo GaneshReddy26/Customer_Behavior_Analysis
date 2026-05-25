@@ -2,6 +2,8 @@
 
 use customer_behavior_analysis;
 
+-- To confirm that data is loaded or not 
+
 select * from customer
 ;
 
